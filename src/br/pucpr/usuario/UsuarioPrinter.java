@@ -52,8 +52,6 @@ public class UsuarioPrinter {
                     var idStr = u.id() != null ? u.id().toString() : "0";
                     sb.append(String.format("| %-5s | %-20s | %-22s | %-14s |\n", idStr, n, e, c));
                 }
-
-                //Borda inferior
                 sb.repeat(borderChar, 74).append("\n");
 
                 //Espaçamento
