@@ -49,11 +49,6 @@ public class UsuarioPrinter {
                         c = "CPF INVALIDO";
                     }
 
-    Análise Crítica: Esquadrinhe o método print e identifique as violações de boas práticas de programação e orientação a objetos.
-    Mapeamento: Liste quais sintomas de código deteriorado (Code Smells) estão presentes e quais princípios de design foram violados.
-    Refatoração: Aplique técnicas de refatoração para transformar o código em uma solução limpa, bem estruturada e fácil de manter.
-
-
                     var idStr = u.id() != null ? u.id().toString() : "0";
                     sb.append(String.format("| %-5s | %-20s | %-22s | %-14s |\n", idStr, n, e, c));
                 }
