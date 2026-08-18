@@ -1,3 +1,6 @@
+
+Dificuldades encontradas: A maior dificuldade é o print mistura várias responsabilidades, dificultando separar partes sem alterar o resultado, tem tambem dois tipos de saída, o print e o println que gera diferençca na quebra de linhas, tem tambem o bloco de impressao que esta posicionado em um laço for ao inves de estar no if.
+
 # Exemplo Prático: Análise de Código e Qualidade de Software
 
 Este repositório contém um exemplo didático em Java desenvolvido para a disciplina de **Design Patterns**.
